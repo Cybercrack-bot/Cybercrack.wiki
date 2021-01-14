@@ -1,0 +1,1 @@
+The new version 0.2 is releasing soon
